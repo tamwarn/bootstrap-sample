@@ -1,0 +1,12 @@
+semantic versioning
+
+5.3.8
+5.4.1
+
+<major> , <minor> . <release/build> . <optional>
+
+Major - Breaking changes. You can't just drop in new version
+Minor - Enhancements. Additions. Non-breaking.
+Release- Packaging, bug fixes? Non-Breaking
+
+24h2.26100.7462

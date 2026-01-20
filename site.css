@@ -1,0 +1,27 @@
+:root{
+    --header-height: 100px;
+    --header-bg-color: rgb(110,185,250);
+    --header-text-color: #antiquewhite;
+    --active-bg-color: rgb(118,155,187)
+
+}
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+
+}
+header {
+    height: var(--header-height);
+    background-color: var(--header-bg-color);
+    margin-bottom: 1rem;
+    color: var(--header-yext-color);
+    padding-top: 1rem;
+}
+
+.list-group-item.active {
+    background-color: var(--active-bg-color);
+    border-color: var(--active-bg-color);
+}
